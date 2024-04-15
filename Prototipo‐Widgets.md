@@ -14,6 +14,7 @@ Principais parâmetros
 
 ## GestureDetector
 Detecta toques do usuário em widgets filho e pode executar ações com base nesses toques. Por exemplo, na nossa aplicação tiveram elementos que ao clicar, abria outra tela, como nos personagens. <br>
+
 Parâmetros:
 
 - onTap: Uma função de retorno de chamada chamada quando o usuário toca no widget.
@@ -22,6 +23,7 @@ Parâmetros:
 
 ## Container
 É um widget versátil usado para layout, estilo e posicionamento de outros widgets. Ele é comumente usado para envolver outros widgets e aplicar decorações, como cor de fundo, bordas, preenchimento e margens. Além disso, o Container pode ser usado para controlar o tamanho, a altura e a largura do widget children. <br>
+
 Parâmetros:
 
 - alignment: Define a posição do conteúdo dentro do contêiner. Pode ser Alignment.topLeft, Alignment.center, Alignment.bottomRight, entre outros.
@@ -42,6 +44,7 @@ Parâmetros:
 
 ## Text
 Usado para exibir texto formatado na tela. Ele permite personalizar várias propriedades do texto, como fonte, tamanho, cor e alinhamento. <br>
+
 Principais parâmetros
 - text: const text("texto que irá ser add") // parâmetro para add texto
 
@@ -53,6 +56,7 @@ Principais parâmetros
 
 ## ButtonBar
 Para criar o menu. <br>
+
 Parâmetros:
 
 - alignment: Este parâmetro define o alinhamento horizontal dos botões dentro da ButtonBar.
