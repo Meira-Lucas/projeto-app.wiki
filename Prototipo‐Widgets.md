@@ -50,6 +50,7 @@ Principais parâmetros
 
 ## Image
 É usado para exibir imagens na interface do aplicativo. Ele suporta diferentes formatos de imagem, como PNG, JPEG, GIF e outros. <br>
+
 Principais parâmetros
 - Const Image ( image.Network("end. da imagem") // add a imagem na tela
 )
