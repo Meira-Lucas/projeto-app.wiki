@@ -1,0 +1,2 @@
+Esse projeto ira abordar sobre o jogo do "Aladdin" de 1993, os jogadores assumem o papel do protagonista, Aladdin, um jovem ladrão que vive nas ruas de Agrabah, uma cidade fictícia do Oriente Médio. A história segue de perto o enredo do filme da Disney, onde Aladdin encontra uma lâmpada mágica contendo um gênio que concede três desejos. Com a ajuda do Gênio e de seu macaco de estimação, Abu, Aladdin embarca em uma jornada para ganhar o coração da princesa Jasmine e derrotar o malvado feiticeiro Jafar.
+
