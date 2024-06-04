@@ -1,5 +1,7 @@
 # Desenvolvimento explicação
 
+## Vídeo com a execução do projeto
+
 ## Tela main.dart
 Essa tela exibe o menu inicial (TelaMenu). O menu contém botões que navegam para diferentes páginas: His, Des, Pla, e Cur. Cada botão é estilizado e posiciona-se em uma coluna central. As imagens são carregadas da pasta img que foi adicionada ao projeto.
 
