@@ -2,7 +2,8 @@
 
 ## Vídeo com a execução do projeto
 
-https://github.com/Meira-Lucas/projeto-app/assets/127851983/883d21f0-d2d2-4a92-b0e4-91a40d34a714
+
+https://github.com/Meira-Lucas/projeto-app/assets/127851983/a230d664-79aa-41c0-ae47-e051d854f4ae
 
 ## Tela main.dart
 Essa tela exibe o menu inicial (TelaMenu). O menu contém botões que navegam para diferentes páginas: His, Des, Pla, e Cur. Cada botão é estilizado e posiciona-se em uma coluna central. As imagens são carregadas da pasta img que foi adicionada ao projeto.
