@@ -285,67 +285,94 @@ Todos as telas de navegação vão possuir uma "AppBar". Ela possui a mesma estr
 Essa tela (Pla) exibe informações sobre as diferentes plataformas em que o jogo "Aladdin" de 1993 foi lançado. A tela inclui uma barra de aplicativos, imagens e texto descritivo estilizado.
 
 ```Dart
-Row(
+import 'package:flutter/material.dart';
+import 'Plataformas.dart';
+import 'package:carousel_slider/carousel_slider.dart';
+
+final List<Plataformas> plataforma = [
+  Plataformas(
+    nome: 'WINDOWS', 
+    imagem: 'https://upload.wikimedia.org/wikipedia/pt/e/e0/Windows_logo.png',
+  ),
+  Plataformas(
+    nome: 'SNES', 
+    imagem: 'https://cdn.pixabay.com/photo/2020/05/24/12/13/snes-5214011_960_720.png',
+  ),
+  Plataformas(
+    nome: 'GAME BOY', 
+    imagem: 'img/game_boy.png',
+  ),
+  Plataformas(
+    nome: 'GBA', 
+    imagem: 'img/gba.png',
+  ),
+  Plataformas(
+    nome: 'AMIGAOS', 
+    imagem: 'https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Boing_Ball.svg/1200px-Boing_Ball.svg.png',
+  ),
+];
+
+class Pla extends StatelessWidget {
+  const Pla({Key? key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text('Plataformas'),
+        backgroundColor: const Color(0xFFF9B639),
+      ),
+      body: Column(
+        children: [
+          SizedBox(height: 20), // Espaço acima do carrossel
+          CarouselSlider.builder(
+            itemCount: plataforma.length,
+            itemBuilder: (context, index, realIndex) {
+              final _plataforma = plataforma[index];
+              return Column(
+                mainAxisAlignment: MainAxisAlignment.center,
                 children: [
-                  Expanded(
-                    child: Column(
-                      children: [
-                        Image.network(
-                          'https://upload.wikimedia.org/wikipedia/pt/e/e0/Windows_logo.png',
-                          width: 100, // Ajuste conforme necessário
-                          height: 100,
-                        ),
-                        SizedBox(height: 10,),
-                        Container(
-                          decoration: BoxDecoration(
-                            color: const Color(0xFFF9B639), // Cor de fundo do texto
-                            borderRadius: BorderRadius.circular(10), // Borda arredondada
-                          ),
-                          padding: const EdgeInsets.all(8.0), // Padding interno do container do texto
-                          child: Text(
-                            'WINDOWS',
-                            textAlign: TextAlign.center,
-                            style: TextStyle(
-                              fontSize: 14,
-                              fontWeight: FontWeight.bold,
-                              color: Color(0xFFF1F2F2), // Cor do texto
-                            ),
-                          ),
-                        ),
-                      ],
-                    ),
+                  Image.network(
+                    _plataforma.imagem,
+                    width: 250,
+                    height: 250,
+                    fit: BoxFit.contain,
                   ),
-                  SizedBox(width: 20,),
-                  Expanded(
-                    child: Column(
-                      children: [
-                        Image.network(
-                          'https://cdn.pixabay.com/photo/2020/05/24/12/13/snes-5214011_960_720.png',
-                          width: 100, // Ajuste conforme necessário
-                          height: 100,
-                        ),
-                        SizedBox(height: 10,),
-                        Container(
-                          decoration: BoxDecoration(
-                            color: const Color(0xFFF9B639), // Cor de fundo do texto
-                            borderRadius: BorderRadius.circular(10), // Borda arredondada
-                          ),
-                          padding: const EdgeInsets.all(8.0), // Padding interno do container do texto
-                          child: Text(
-                            'SNES',
-                            textAlign: TextAlign.center,
-                            style: TextStyle(
-                              fontSize: 14,
-                              fontWeight: FontWeight.bold,
-                              color: Color(0xFFF1F2F2), // Cor do texto
-                            ),
-                          ),
-                        ),
-                      ],
+                  SizedBox(height: 40),
+                  Container(
+                    decoration: BoxDecoration(
+                      color: const Color(0xFFF9B639), // Cor de fundo do nome da plataforma
+                      borderRadius: BorderRadius.circular(10),
+                    ),
+                    padding: const EdgeInsets.all(8.0),
+                    child: Text(
+                      _plataforma.nome,
+                      textAlign: TextAlign.center,
+                      style: const TextStyle(
+                        fontSize: 25,
+                        fontWeight: FontWeight.bold,
+                        color: Colors.white, // Cor do texto
+                      ),
                     ),
                   ),
                 ],
-              ),
+              );
+            },
+            options: CarouselOptions(
+              height: 500,
+              enlargeCenterPage: true,
+              autoPlay: true,
+              autoPlayInterval: Duration(seconds: 3),
+              autoPlayAnimationDuration: Duration(milliseconds: 800),
+              enableInfiniteScroll: true,
+              viewportFraction: 0.7,
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
 ```
 ### Composição da tela
 A tela também possui uma "AppBar" e é organizada em linhas (row), onde em cada linha possui duas colunas (Column). Cada coluna tem uma imagem, logo abaixo um texto estilizado dentro de um "Containner". Isso se repete 3 vezes, menos na ultima linha que possui apenas uma coluna (Column).
