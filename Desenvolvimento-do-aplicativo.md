@@ -2,8 +2,11 @@
 
 ## Vídeo com a execução do projeto
 
+https://github.com/user-attachments/assets/64f5aa2b-c608-4100-80f1-7584048aa32b
 
-https://github.com/Meira-Lucas/projeto-app/assets/127851983/a230d664-79aa-41c0-ae47-e051d854f4ae
+
+
+
 
 ## Tela main.dart
 
@@ -399,7 +402,10 @@ A tela também possui uma "AppBar" e é organizada em linhas (row), onde em cada
 
 
 ## Tela curiosidade
-Essa tela (Cur) exibe curiosidades sobre o jogo "Aladdin" de 1993. A tela inclui uma barra de aplicativos, imagens e texto descritivo estilizado.
+Dados: Cria uma lista de curiosidades com título e texto.
+Interface: O widget principal é uma tela (`Scaffold`) com uma `AppBar` e um corpo (`SingleChildScrollView`) que contém:
+Um título centralizado com imagem de fundo.
+Uma lista de curiosidades exibida como cartões. Cada curiosidade tem um título e um texto estilizados, organizados em colunas.
 
 ```Dart
 import 'package:flutter/material.dart';
