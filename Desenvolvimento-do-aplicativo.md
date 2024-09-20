@@ -8,7 +8,8 @@ https://github.com/Meira-Lucas/projeto-app/assets/127851983/a230d664-79aa-41c0-a
 ## Tela main.dart
 Essa tela exibe o menu inicial (TelaMenu). O menu contém botões que navegam para diferentes páginas: His, Des, Pla, e Cur. Cada botão é estilizado e posiciona-se em uma coluna central. As imagens são carregadas da pasta img que foi adicionada ao projeto.
 
-```import 'package:flutter/material.dart';
+```Dart
+import 'package:flutter/material.dart';
 import 'Pla.dart';
 import 'Cur.dart';
 import 'Sob.dart';
