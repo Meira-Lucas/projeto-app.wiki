@@ -11,11 +11,8 @@ https://github.com/user-attachments/assets/64f5aa2b-c608-4100-80f1-7584048aa32b
 ## Tela main.dart
 
 Arquivos (`Pla.dart`, `Cur.dart`, `Sob.dart`, `Per.dart`) que representam as telas de destino.
-
 O aplicativo é inicializado com o widget `MainApp`, que define o tema e a tela inicial (`TelaMenu`).
-
 Widget `MainApp` configura o tema com uma cor de fundo e define `TelaMenu` como a tela inicial.
-
 Tela de Menu - `TelaMenu`
 Contém um layout com imagens no topo e botões grandes centralizados.
 Cada botão usa `Navigator.push` para redirecionar para uma nova tela (`Sob`, `Per`, `Pla`, `Cur`).
@@ -186,7 +183,7 @@ class TelaMenu extends StatelessWidget {
 ```
 
 ### Composição da tela
-A tela possui uma "AppBar", que é uma barra de aplicativos no topo com o título "História". Tudo está dentro de um "SingleChildScrollView", permitindo que a tela seja rolável na vertical.
+A tela possui uma "AppBar", que é uma barra de aplicativos no topo com o título "Sobre". Tudo está dentro de um "SingleChildScrollView", permitindo que a tela seja rolável na vertical.
 Os elementos são organizados em coluna com "SizedBox" para adicionar um espaçamento vertical. O título é uma imagem, logo abaixo possui mais uma. Em seguida possuem textos personalizados organizados em "Container", que é responsável por atribuir o fundo amarelo com borda arredondada.
 
 ![MAIN](https://github.com/user-attachments/assets/96daa115-671c-4b87-8295-d951b5d2a675)
@@ -303,7 +300,13 @@ Todos as telas de navegação vão possuir uma "AppBar". Ela possui a mesma estr
 
 
 ## Tela Plataformas
-Essa tela (Pla) exibe informações sobre as diferentes plataformas em que o jogo "Aladdin" de 1993 foi lançado. A tela inclui uma barra de aplicativos, imagens e texto descritivo estilizado.
+Este código cria uma tela que exibe um carrossel de plataformas de jogo usando o `CarouselSlider`.
+Importações `carousel_slider`, além do arquivo `Plataformas.dart` que contém a classe `Plataformas`.
+Lista de Plataformas Define uma lista de objetos `Plataformas` com nome e imagem para cada plataforma.
+Tela `Pla`
+   - Exibe uma `AppBar` com o título "Plataformas".
+   - Usa o `CarouselSlider.builder` para mostrar as plataformas em um carrossel.
+   - Cada item no carrossel exibe a imagem da plataforma e seu nome em destaque.
 
 ```Dart
 import 'package:flutter/material.dart';
@@ -396,7 +399,8 @@ class Pla extends StatelessWidget {
 }
 ```
 ### Composição da tela
-A tela também possui uma "AppBar" e é organizada em linhas (row), onde em cada linha possui duas colunas (Column). Cada coluna tem uma imagem, logo abaixo um texto estilizado dentro de um "Containner". Isso se repete 3 vezes, menos na ultima linha que possui apenas uma coluna (Column).
+A tela também possui uma "AppBar" e é organizada em uma coluna (Column), onde contém um carrossel de imagens que exibe diferentes plataformas de jogos. Cada item do carrossel possui uma imagem no topo e, logo abaixo, um texto estilizado dentro de um "Container", que exibe o nome da plataforma. O carrossel é exibido centralizado e passa automaticamente entre as plataformas em intervalos regulares.
+
 
 ![PLA](https://github.com/user-attachments/assets/a9fcd2ca-99c2-43ec-97b5-4fda61603175)
 
@@ -528,13 +532,21 @@ class Cur extends StatelessWidget {
 
 ```
 ### Composição da tela
-A tela é composta por uma "AppBar" de inicio, e logo abaixo "Containers" organizados em colunas, onde em cada um possui um titulo dentro de outro "Container" e textos. Os "Containers" com os títulos possuem uma cor mais escura, diferenciando-os dos que estão dentro.
+A tela também possui uma "AppBar" e é organizada em uma coluna (Column). No topo, há um título centralizado dentro de um "Container" com imagem de fundo. Abaixo do título, várias curiosidades são exibidas, cada uma dentro de um "Container" estilizado com cor de fundo e bordas arredondadas. Cada curiosidade contém um título em destaque e um texto explicativo logo abaixo. Esses elementos são organizados verticalmente com espaçamento entre eles.
 
 ![CUR](https://github.com/user-attachments/assets/5b399119-d364-469a-88b2-8c3e6c1255c3)
 
 
 ## Tela Personagens
-Essa tela (Cur) exibe curiosidades sobre o jogo "Aladdin" de 1993. A tela inclui uma barra de aplicativos, imagens e texto descritivo estilizado.
+Lista de Personagens define uma lista de objetos `Personagem`, cada um com nome, história, aparência e imagem.
+Tela `Per`
+Exibe uma `AppBar` com o título "Personagens".
+Usa um `SingleChildScrollView` para permitir a rolagem da lista de personagens.
+Cada personagem é exibido com o nome estilizado dentro de um `Container` e sua imagem logo abaixo.
+Ao clicar na imagem, o usuário é levado para outra tela (`DescricaoPersonagem`), que exibe mais detalhes sobre a história e aparência do personagem.
+Tela `DescricaoPersonagem`
+Contém a descrição detalhada do personagem dividido em "História" e "Aparência", cada um estilizado com títulos em destaque dentro de `Containers`.
+
 
 ```Dart
 import 'package:flutter/material.dart';
@@ -787,7 +799,7 @@ class DescricaoPersonagem extends StatelessWidget {
 
 ```
 ### Composição da tela
-A tela é composta por uma "AppBar" de inicio, e logo abaixo "Containers" organizados em colunas, onde em cada um possui um titulo dentro de outro "Container" e textos. Os "Containers" com os títulos possuem uma cor mais escura, diferenciando-os dos que estão dentro.
+A tela também possui uma "AppBar" e é organizada em uma coluna (Column). Cada personagem é exibido com seu nome dentro de um "Container" estilizado com uma imagem de fundo. Abaixo do nome, há uma imagem do personagem que, ao ser clicada, leva a uma nova tela onde os detalhes da história e aparência do personagem são apresentados. Esses detalhes estão dentro de "Containers" estilizados com títulos em destaque e textos explicativos logo abaixo, tudo alinhado ao centro.
 
 
 ![PER1](https://github.com/user-attachments/assets/3d4d5b68-cbc7-4fb7-8500-1325adb8dedd)
