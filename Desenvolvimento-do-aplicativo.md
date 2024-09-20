@@ -172,7 +172,8 @@ class TelaMenu extends StatelessWidget {
 A tela possui uma "AppBar", que é uma barra de aplicativos no topo com o título "História". Tudo está dentro de um "SingleChildScrollView", permitindo que a tela seja rolável na vertical.
 Os elementos são organizados em coluna com "SizedBox" para adicionar um espaçamento vertical. O título é uma imagem, logo abaixo possui mais uma. Em seguida possuem textos personalizados organizados em "Container", que é responsável por atribuir o fundo amarelo com borda arredondada.
 
-![imgdenis2](https://github.com/Meira-Lucas/projeto-app/assets/127851983/eae28f12-633f-4aa8-baa2-6a2c792b1c4f)
+![MAIN](https://github.com/user-attachments/assets/96daa115-671c-4b87-8295-d951b5d2a675)
+
 
 ## Tela Sobre
 Esta tela (Des) exibe informações sobre o desenvolvimento do jogo "Aladdin" de 1993. A tela inclui uma barra de aplicativos, imagens e texto descritivo estilizado.
@@ -279,7 +280,10 @@ class Sob extends StatelessWidget {
 ### Composição da tela
 Todos as telas de navegação vão possuir uma "AppBar". Ela possui a mesma estrutura do título sendo uma imagem, o texto organizado em um "Container" e finalizando com outra imagem, tudo isso organizado em uma coluna.
 
-![imgdenis3](https://github.com/Meira-Lucas/projeto-app/assets/127851983/027504ae-146c-49e4-ab5b-51a6daf856b6)
+![SOBRE1](https://github.com/user-attachments/assets/308cd9c0-fb5d-4f43-9fa7-8d6e9b6202e8)
+![SOBRE2](https://github.com/user-attachments/assets/69672a40-5adc-4eb6-92f9-d47ec6e5bdf3)
+
+
 
 ## Tela Plataformas
 Essa tela (Pla) exibe informações sobre as diferentes plataformas em que o jogo "Aladdin" de 1993 foi lançado. A tela inclui uma barra de aplicativos, imagens e texto descritivo estilizado.
@@ -377,7 +381,8 @@ class Pla extends StatelessWidget {
 ### Composição da tela
 A tela também possui uma "AppBar" e é organizada em linhas (row), onde em cada linha possui duas colunas (Column). Cada coluna tem uma imagem, logo abaixo um texto estilizado dentro de um "Containner". Isso se repete 3 vezes, menos na ultima linha que possui apenas uma coluna (Column).
 
-![imgdenis4](https://github.com/Meira-Lucas/projeto-app/assets/127851983/8ce780c0-2ffb-466e-a7f6-9a184c94bc41)
+![PLA](https://github.com/user-attachments/assets/a9fcd2ca-99c2-43ec-97b5-4fda61603175)
+
 
 ## Tela curiosidade
 Essa tela (Cur) exibe curiosidades sobre o jogo "Aladdin" de 1993. A tela inclui uma barra de aplicativos, imagens e texto descritivo estilizado.
@@ -505,7 +510,8 @@ class Cur extends StatelessWidget {
 ### Composição da tela
 A tela é composta por uma "AppBar" de inicio, e logo abaixo "Containers" organizados em colunas, onde em cada um possui um titulo dentro de outro "Container" e textos. Os "Containers" com os títulos possuem uma cor mais escura, diferenciando-os dos que estão dentro.
 
-![imgdenis5](https://github.com/Meira-Lucas/projeto-app/assets/127851983/b17e7f27-b0ce-44dd-aa66-dc484e2a1360)
+![CUR](https://github.com/user-attachments/assets/5b399119-d364-469a-88b2-8c3e6c1255c3)
+
 
 ## Tela Personagens
 Essa tela (Cur) exibe curiosidades sobre o jogo "Aladdin" de 1993. A tela inclui uma barra de aplicativos, imagens e texto descritivo estilizado.
@@ -762,3 +768,9 @@ class DescricaoPersonagem extends StatelessWidget {
 ```
 ### Composição da tela
 A tela é composta por uma "AppBar" de inicio, e logo abaixo "Containers" organizados em colunas, onde em cada um possui um titulo dentro de outro "Container" e textos. Os "Containers" com os títulos possuem uma cor mais escura, diferenciando-os dos que estão dentro.
+
+
+![PER1](https://github.com/user-attachments/assets/3d4d5b68-cbc7-4fb7-8500-1325adb8dedd)
+![PER2](https://github.com/user-attachments/assets/8248826e-193a-477f-bec5-b3648c0adae6)
+![PER3](https://github.com/user-attachments/assets/a02befec-4007-4562-96ae-740fc8a6e420)
+
