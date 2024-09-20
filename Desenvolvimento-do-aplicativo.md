@@ -8,7 +8,30 @@ https://github.com/Meira-Lucas/projeto-app/assets/127851983/a230d664-79aa-41c0-a
 ## Tela main.dart
 Essa tela exibe o menu inicial (TelaMenu). O menu contém botões que navegam para diferentes páginas: His, Des, Pla, e Cur. Cada botão é estilizado e posiciona-se em uma coluna central. As imagens são carregadas da pasta img que foi adicionada ao projeto.
 
-```Dart
+```import 'package:flutter/material.dart';
+import 'Pla.dart';
+import 'Cur.dart';
+import 'Sob.dart';
+import 'Per.dart';
+
+void main() {
+  runApp(const MainApp());
+}
+
+class MainApp extends StatelessWidget {
+  const MainApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      theme: ThemeData(
+        scaffoldBackgroundColor: Color.fromARGB(255, 126, 32, 116), // Define a cor de fundo como transparente
+      ),
+      home: const TelaMenu(),
+    );
+  }
+}
+
 class TelaMenu extends StatelessWidget {
   const TelaMenu({super.key});
 
@@ -49,11 +72,11 @@ class TelaMenu extends StatelessWidget {
                     Navigator.push(
                       context,
                       MaterialPageRoute(
-                        builder: (context) => His(),
+                        builder: (context) => Sob(),
                       ),
                     );
                   },
-                    child: Text("H I S T Ó R I A"),
+                    child: Text("S O B R E"),
                     style: ButtonStyle(
                       backgroundColor: MaterialStateProperty.all(Color(0xFFF9B639)), 
                       foregroundColor: MaterialStateProperty.all(Color(0xFFF1F2F2)),  
@@ -70,11 +93,11 @@ class TelaMenu extends StatelessWidget {
                     Navigator.push(
                       context,
                       MaterialPageRoute(
-                        builder: (context) => Des(),
+                        builder: (context) => Per(),
                       ),
                     );
                   },
-                    child: Text("D E S E N V O L V I M E N T O"),
+                    child: Text("P E R S O N A G E N S"),
                     style: ButtonStyle(
                       backgroundColor: MaterialStateProperty.all(Color(0xFFF9B639)), 
                       foregroundColor: MaterialStateProperty.all(Color(0xFFF1F2F2)),  
@@ -140,87 +163,8 @@ class TelaMenu extends StatelessWidget {
     );
   }
 }
-```
 
-### Composição da tela
-A tela Usa um Scaffold com um Stack para sobrepor os componentes. Na parte central (Center), um Column organiza os elementos verticalmente:
-No topo possui uma linha (Row) contendo duas imagens de "gênio" e uma imagem de "título" entre elas. Logo abaixo tem quatro botões (ElevatedButton) que navegam para as páginas correspondentes ao serem pressionados. Por fim, uma imagem de "lâmpada" na parte inferior. Todas as telas possuem um padding horizontal, fazendo com que os elementos não fiquem grudados na borda.
 
-![imgdenis1](https://github.com/Meira-Lucas/projeto-app/assets/127851983/fd7bd98b-7cbe-4446-9996-1f27cf628cd7)
-
-## Tela de História
-Esta página (His) é uma tela que exibe informações sobre a história do jogo "Aladdin" de 1993. A tela inclui uma barra de aplicativos, imagens e texto descritivo estilizado.
-
-```Dart
-class His extends StatelessWidget {
-  const His({Key? key});
-
-  @override
-  Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(
-        title: const Text('História'),
-        backgroundColor: const Color(0xFFF9B639),
-      ),
-      body: SingleChildScrollView(
-        child: Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 45.0), // Adiciona padding horizontal
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.center,
-            children: [
-              SizedBox(height: 35,),
-              Image.network(
-                'img/titulo_historia.png',
-              ),
-              SizedBox(height: 15,),
-              ClipRRect(
-                borderRadius: BorderRadius.circular(10),
-                child: Image.network(
-                  'img/game_historia.png',
-                  width: 250,
-                ),
-              ),
-              SizedBox(height: 35,),
-              Container(
-                padding: const EdgeInsets.all(10), // Padding interno do container do texto
-                decoration: BoxDecoration(
-                  color: Color(0xFFF9B639), // Cor de fundo do container do texto
-                  borderRadius: BorderRadius.circular(10), // Borda arredondada
-                ),
-                child: Text(
-                  'NO JOGO "ALADDIN" DE 1993,OS JOGADORES ASSUMEM O PAPEL DO PROTAGONISTA, ALADDIN, UM JOVEM LADRÃO QUE VIVE NAS RUAS DE AGRABAH, UMA CIDADE FICTÍCIA DO ORIENTE MÉDIO. A HISTÓRIA SEGUE DE PERTO O ENREDO DO FILME DA DISNEY, ONDE ALADDIN ENCONTRA UMA LÂMPADA MÁGICA CONTENDO UM GÊNIO QUE CONCEDE TRÊS DESEJOS. COM A AJUDA DO GÊNIO E DE SEU MACACO DE ESTIMAÇÃO, ABU,ALADDIN EMBARCA EM UMA JORNADA PARA GANHAR O CORAÇÃO DA PRINCESA JASMINE E DERROTAR O MALVADO FEITICEIRO JAFAR.', // Texto do botão
-                  textAlign: TextAlign.center, // Alinha o texto no centro
-                  style: TextStyle(
-                    fontSize: 14,
-                    fontWeight: FontWeight.bold,
-                    color: Color(0xFFF1F2F2), // Cor do texto
-                  ),
-                ),
-              ),
-              SizedBox(height: 35,),
-              Container(
-                padding: const EdgeInsets.all(10), // Padding interno do container do texto
-                decoration: BoxDecoration(
-                  color: Color(0xFFF9B639), // Cor de fundo do container do texto
-                  borderRadius: BorderRadius.circular(10), // Borda arredondada
-                ),
-                child: Text(
-                  'NO JOGO, OS JOGADORES ENFRENTAM VÁRIOS DESAFIOSE INIMIGOS ENQUANTO PERCORREM DIFERENTES NÍVEIS INSPIRADOS NO FILME.ELES PRECISAM CORRER,PULAR E LUTAR CONTRA GUARDAS DO PALÁCIO,CRIATURAS MÍSTICAS E OUTROS OBSTÁCULOS PARA AVANÇAR NA HISTÓRIA. ALÉM DISSO, O JOGO APRESENTA MINI-JOGOS E QUEBRACABEÇAS QUE COMPLEMENTAM A JOGABILIDADE PRINCIPAL.', // Texto do botão
-                  textAlign: TextAlign.center, // Alinha o texto no centro
-                  style: TextStyle(
-                    fontSize: 14,
-                    fontWeight: FontWeight.bold,
-                    color: Color(0xFFF1F2F2), // Cor do texto
-                  ),
-                ),
-              ),
-            ],
-          ),
-        ),
-      ),
-    );
-  }
-}
 ```
 
 ### Composição da tela
