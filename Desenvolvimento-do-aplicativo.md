@@ -6,7 +6,21 @@
 https://github.com/Meira-Lucas/projeto-app/assets/127851983/a230d664-79aa-41c0-ae47-e051d854f4ae
 
 ## Tela main.dart
-Essa tela exibe o menu inicial (TelaMenu). O menu contém botões que navegam para diferentes páginas: His, Des, Pla, e Cur. Cada botão é estilizado e posiciona-se em uma coluna central. As imagens são carregadas da pasta img que foi adicionada ao projeto.
+
+Arquivos (`Pla.dart`, `Cur.dart`, `Sob.dart`, `Per.dart`) que representam as telas de destino.
+
+O aplicativo é inicializado com o widget `MainApp`, que define o tema e a tela inicial (`TelaMenu`).
+
+Widget `MainApp` configura o tema com uma cor de fundo e define `TelaMenu` como a tela inicial.
+
+Tela de Menu - `TelaMenu`
+Contém um layout com imagens no topo e botões grandes centralizados.
+Cada botão usa `Navigator.push` para redirecionar para uma nova tela (`Sob`, `Per`, `Pla`, `Cur`).
+A tela também exibe uma imagem inferior (lâmpada).
+
+Os botões são estilizados com uma cor dourada e têm bordas arredondadas, e o layout é centralizado com espaçamento entre os elementos.
+
+
 
 ```Dart
 import 'package:flutter/material.dart';
