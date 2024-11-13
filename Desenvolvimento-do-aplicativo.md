@@ -9,24 +9,17 @@ https://github.com/user-attachments/assets/039de12a-4123-427a-8b09-548aefbdeb33
 
 ## Tela main.dart
 
-Arquivos (`Pla.dart`, `Cur.dart`, `Sob.dart`, `Per.dart`) que representam as telas de destino.
-O aplicativo é inicializado com o widget `MainApp`, que define o tema e a tela inicial (`TelaMenu`).
-Widget `MainApp` configura o tema com uma cor de fundo e define `TelaMenu` como a tela inicial.
-Tela de Menu - `TelaMenu`
-Contém um layout com imagens no topo e botões grandes centralizados.
-Cada botão usa `Navigator.push` para redirecionar para uma nova tela (`Sob`, `Per`, `Pla`, `Cur`).
-A tela também exibe uma imagem inferior (lâmpada).
+No widget MainApp, o tema configura um fundo azul-violeta. A tela principal TelaMenu apresenta uma imagem de título centralizada na parte superior, seguida por quatro botões grandes (Biografia, Álbuns, Prêmios e Curiosidades) que redirecionam para telas específicas (Bio, Alb, Pre e Cur).
 
-Os botões são estilizados com uma cor dourada e têm bordas arredondadas, e o layout é centralizado com espaçamento entre os elementos.
-
+Cada botão possui um estilo com fundo rosa, texto claro, bordas arredondadas e espaçamento interno significativo. O layout é organizado com espaçamentos entre a imagem e os botões, proporcionando uma estrutura limpa e centralizada.
 
 
 ```Dart
 import 'package:flutter/material.dart';
-import 'Pla.dart';
+import 'Pre.dart';  
 import 'Cur.dart';
-import 'Sob.dart';
-import 'Per.dart';
+import 'Bio.dart';
+import 'Alb.dart';
 
 void main() {
   runApp(const MainApp());
@@ -39,7 +32,7 @@ class MainApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       theme: ThemeData(
-        scaffoldBackgroundColor: Color.fromARGB(255, 126, 32, 116), // Define a cor de fundo como transparente
+        scaffoldBackgroundColor: Color.fromARGB(255, 73, 41, 255), // Define a cor de fundo como transparente
       ),
       home: const TelaMenu(),
     );
@@ -62,10 +55,7 @@ class TelaMenu extends StatelessWidget {
                 Row(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
-                    Image.network(
-                      'img/genio.png',
-                      width: 50, 
-                    ),
+                    
                     const SizedBox(width: 10), // Espaçamento entre a imagem e o texto
                     const SizedBox(width: 10), // Espaçamento entre o texto e a imagem
                     Image.network(
@@ -74,10 +64,6 @@ class TelaMenu extends StatelessWidget {
                       
                     ),
                     const SizedBox(width: 10), // Espaçamento entre o texto e a imagem
-                    Image.network(
-                      'img/genio.png',
-                      width: 50, 
-                    ),
                   ],
                 ),
                 const SizedBox(height: 20),
@@ -86,13 +72,13 @@ class TelaMenu extends StatelessWidget {
                     Navigator.push(
                       context,
                       MaterialPageRoute(
-                        builder: (context) => Sob(),
+                        builder: (context) => Bio(),
                       ),
                     );
                   },
-                    child: Text("S O B R E"),
+                    child: Text("B I O G R A F I A"),
                     style: ButtonStyle(
-                      backgroundColor: MaterialStateProperty.all(Color(0xFFF9B639)), 
+                      backgroundColor: MaterialStateProperty.all(Color(0xFFFF7A7A)), 
                       foregroundColor: MaterialStateProperty.all(Color(0xFFF1F2F2)),  
                       padding: MaterialStateProperty.all(EdgeInsets.symmetric(vertical: 25)), 
                       minimumSize: MaterialStateProperty.all(Size(320, 0)), 
@@ -107,13 +93,13 @@ class TelaMenu extends StatelessWidget {
                     Navigator.push(
                       context,
                       MaterialPageRoute(
-                        builder: (context) => Per(),
+                        builder: (context) => Alb(),
                       ),
                     );
                   },
-                    child: Text("P E R S O N A G E N S"),
+                    child: Text("Á L B U N S"),
                     style: ButtonStyle(
-                      backgroundColor: MaterialStateProperty.all(Color(0xFFF9B639)), 
+                      backgroundColor: MaterialStateProperty.all(Color(0xFFFF7A7A)), 
                       foregroundColor: MaterialStateProperty.all(Color(0xFFF1F2F2)),  
                       padding: MaterialStateProperty.all(EdgeInsets.symmetric(vertical: 25)), 
                       minimumSize: MaterialStateProperty.all(Size(320, 0)), 
@@ -128,13 +114,13 @@ class TelaMenu extends StatelessWidget {
                       Navigator.push(
                       context,
                       MaterialPageRoute(
-                        builder: (context) => Pla(),
+                        builder: (context) => Pre(),
                       ),
                     );
                   },
-                    child: Text("P L A T A F O R M A S"),
+                    child: Text("P R Ê M I O S"),
                     style: ButtonStyle(
-                      backgroundColor: MaterialStateProperty.all(Color(0xFFF9B639)), 
+                      backgroundColor: MaterialStateProperty.all(Color(0xFFFF7A7A)), 
                       foregroundColor: MaterialStateProperty.all(Color(0xFFF1F2F2)),  
                       padding: MaterialStateProperty.all(EdgeInsets.symmetric(vertical: 25)), 
                       minimumSize: MaterialStateProperty.all(Size(320, 0)), 
@@ -155,7 +141,7 @@ class TelaMenu extends StatelessWidget {
                   },
                     child: Text('C U R I O S I D A D E S'),
                     style: ButtonStyle(
-                      backgroundColor: MaterialStateProperty.all(Color(0xFFF9B639)), 
+                      backgroundColor: MaterialStateProperty.all(Color(0xFFFF7A7A)), 
                       foregroundColor: MaterialStateProperty.all(Color(0xFFF1F2F2)), 
                       padding: MaterialStateProperty.all(EdgeInsets.symmetric(vertical: 25)), 
                       minimumSize: MaterialStateProperty.all(Size(320, 0)), 
@@ -165,10 +151,7 @@ class TelaMenu extends StatelessWidget {
                   ),
                 ),
                 const SizedBox(height: 30),
-                Image.network(
-                  'img/lampada1.png',
-                  width: 250,
-                )
+    
               ], 
             ),
           ),
@@ -177,6 +160,7 @@ class TelaMenu extends StatelessWidget {
     );
   }
 }
+
 
 
 ```
