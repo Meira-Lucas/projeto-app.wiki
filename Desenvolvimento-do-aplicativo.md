@@ -164,12 +164,10 @@ class TelaMenu extends StatelessWidget {
 
 
 ```
+<br>
 
-### Composição da tela
-A tela possui uma "AppBar", que é uma barra de aplicativos no topo com o título "Sobre". Tudo está dentro de um "SingleChildScrollView", permitindo que a tela seja rolável na vertical.
-Os elementos são organizados em coluna com "SizedBox" para adicionar um espaçamento vertical. O título é uma imagem, logo abaixo possui mais uma. Em seguida possuem textos personalizados organizados em "Container", que é responsável por atribuir o fundo amarelo com borda arredondada.
 
-![MAIN](https://github.com/user-attachments/assets/96daa115-671c-4b87-8295-d951b5d2a675)
+![image](https://github.com/user-attachments/assets/01c7402a-1e9d-4184-a6bb-dc409ac8b409)
 
 
 ## Tela Sobre
