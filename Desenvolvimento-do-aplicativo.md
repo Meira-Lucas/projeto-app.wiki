@@ -170,43 +170,42 @@ class TelaMenu extends StatelessWidget {
 ![image](https://github.com/user-attachments/assets/01c7402a-1e9d-4184-a6bb-dc409ac8b409)
 
 
-## Tela Sobre
-Esta tela (Des) exibe informações sobre o desenvolvimento do jogo "Aladdin" de 1993. A tela inclui uma barra de aplicativos, imagens e texto descritivo estilizado.
+## Tela Biografia
+Na tela Bio, o cabeçalho exibe o título "História" em um fundo de cor rosa claro. O corpo da página é uma rolagem única, centralizada, que apresenta o conteúdo de uma lista (biografia). Para cada item, a tela exibe:
+
+Título em Destaque: Um título estilizado com fundo personalizado (imagem fundoTitulos.png) e texto branco em fonte grande e negrito.
+Imagem do Biografado: Uma imagem centralizada com bordas arredondadas, representando Michael Giacchino.
+Descrição Textual: Um container com fundo rosa claro, bordas arredondadas e texto branco centralizado, que descreve detalhes da vida e carreira do biografado.
 
 ```Dart
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/widgets.dart';
-import 'Sobre.dart';
+import 'Biografia.dart';
 
-final List<Sobre> sobre =[
-  Sobre(
-    titulo:'História',
-    texto:'NO JOGO "ALADDIN" DE 1993,OS JOGADORES ASSUMEM O PAPEL DO PROTAGONISTA, ALADDIN, UM JOVEM LADRÃO QUE VIVE NAS RUAS DE AGRABAH, UMA CIDADE FICTÍCIA DO ORIENTE MÉDIO. A HISTÓRIA SEGUE DE PERTO O ENREDO DO FILME DA DISNEY, ONDE ALADDIN ENCONTRA UMA LÂMPADA MÁGICA CONTENDO UM GÊNIO QUE CONCEDE TRÊS DESEJOS. COM A AJUDA DO GÊNIO E DE SEU MACACO DE ESTIMAÇÃO, ABU,ALADDIN EMBARCA EM UMA JORNADA PARA GANHAR O CORAÇÃO DA PRINCESA JASMINE E DERROTAR O MALVADO FEITICEIRO JAFAR. OS JOGADORES ENFRENTAM VÁRIOS DESAFIOSE INIMIGOS ENQUANTO PERCORREM DIFERENTES NÍVEIS INSPIRADOS NO FILME.ELES PRECISAM CORRER,PULAR E LUTAR CONTRA GUARDAS DO PALÁCIO,CRIATURAS MÍSTICAS E OUTROS OBSTÁCULOS PARA AVANÇAR NA HISTÓRIA. ALÉM DISSO, O JOGO APRESENTA MINI-JOGOS E QUEBRACABEÇAS QUE COMPLEMENTAM A JOGABILIDADE PRINCIPAL.',
-    imagem:'img/historiaimg.jpg',
-  ),
-  Sobre(
-    titulo:'Desenvolvimento',
-    texto:'O JOGO "ALADDIN" DE 1993 FOI DESENVOLVIDO PELA VIRGIN GAMES EM COLABORAÇÃO COM A DISNEY. O DESENVOLVIMENTO FOI LIDERADO POR DAVID PERRY, CONHECIDO POR SEU TRABALHO EM OUTROS JOGOS POPULARES DA ÉPOCA. A EQUIPE ENFRENTOU DESAFIOS TÉCNICOS PARA ADAPTAR A ANIMAÇÃO DO FILME PARA OS CONSOLES DE VIDEOGAME DA ÉPOCA, ESPECIALMENTE DEVIDO ÀS LIMITAÇÕES DE HARDWARE. ELES TAMBÉM TRABALHARAM DE PERTO COM A EQUIPE DE ANIMAÇÃO DA DISNEY PARA GARANTIR QUE O JOGO CAPTURASSE A ESSÊNCIA E O ESTILO VISUAL DO FILME. O RESULTADO FOI UM JOGO ACLAMADO PELA CRÍTICA E PELOS JOGADORES, QUE SE TORNOU UM CLÁSSICO DOS JOGOS DE PLATAFORMA DA ERA 16 BITS.',
-    imagem:'img/game_historia.png',
+final List<Biografia> biografia =[
+  Biografia(
+    titulo:'Biografia',
+    texto:'Michael Giacchino nasceu no dia 10 de outubro de 1967 no estado de Nova Jersey, EUA, ele é compositor e ator muito aclamado pelos seus diversos trabalhos, principalmente de composições como: “Married Life” e “Stuff we Did” do filme Up da Dysney e Pixar, além de trabalhos como a composição musical do filme Batman de 2022 dirigido por Matt Revves.',
+    imagem:'img/bio.jpg',
   ),
 
 ];
 
-class Sob extends StatelessWidget {
+class Bio extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
         title: const Text('História'),
-        backgroundColor: const Color(0xFFF9B639),
+        backgroundColor: const Color(0xFFFF7A7A),
       ),
       body: SingleChildScrollView(
         child: Padding(
           padding: const EdgeInsets.symmetric(horizontal: 45.0), // Adiciona padding horizontal
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.center,
-            children: sobre.map((_sobre) {
+            children: biografia.map((_sobre) {
               return Column(
                 children: [
                   SizedBox(height: 35,),
@@ -247,7 +246,7 @@ class Sob extends StatelessWidget {
                   Container(
                     padding: const EdgeInsets.all(10), // Padding interno do container do texto
                     decoration: BoxDecoration(
-                      color: Color.fromARGB(255, 216, 150, 7), // Cor de fundo do container do texto
+                      color: Color(0xFFFF7A7A), // Cor de fundo do container do texto
                       borderRadius: BorderRadius.circular(10), // Borda arredondada
                     ),
                     child: Text(
@@ -272,68 +271,295 @@ class Sob extends StatelessWidget {
   }
 }
 ```
-### Composição da tela
-Todos as telas de navegação vão possuir uma "AppBar". Ela possui a mesma estrutura do título sendo uma imagem, o texto organizado em um "Container" e finalizando com outra imagem, tudo isso organizado em uma coluna.
-
-![SOBRE1](https://github.com/user-attachments/assets/308cd9c0-fb5d-4f43-9fa7-8d6e9b6202e8)
-![SOBRE2](https://github.com/user-attachments/assets/69672a40-5adc-4eb6-92f9-d47ec6e5bdf3)
+<br>
 
 
+![image](https://github.com/user-attachments/assets/d4022204-aadb-44ab-937a-7cb1fdc2164f)
 
-## Tela Plataformas
-Este código cria uma tela que exibe um carrossel de plataformas de jogo usando o `CarouselSlider`.
-Importações `carousel_slider`, além do arquivo `Plataformas.dart` que contém a classe `Plataformas`.
-Lista de Plataformas Define uma lista de objetos `Plataformas` com nome e imagem para cada plataforma.
-Tela `Pla`
-   - Exibe uma `AppBar` com o título "Plataformas".
-   - Usa o `CarouselSlider.builder` para mostrar as plataformas em um carrossel.
-   - Cada item no carrossel exibe a imagem da plataforma e seu nome em destaque.
+
+
+
+## Tela Álbuns
+A tela Alb mostra uma série de álbuns, onde cada um exibe:
+
+Título do Álbum: O nome do álbum é exibido em destaque dentro de uma imagem de fundo estilizada (fundoTitulos.png) com texto branco em fonte grande e negrito.
+Imagem do Álbum: Uma imagem centralizada e com bordas arredondadas representando o álbum. A imagem é interativa (usando GestureDetector), e ao tocar nela, o usuário é levado para a tela de descrição detalhada do álbum.
+Navegação para Descrição: A tela DescricaoAlbum abre ao clicar na imagem, mostrando uma visão detalhada com o título e descrição do álbum.
 
 ```Dart
 import 'package:flutter/material.dart';
-import 'Plataformas.dart';
-import 'package:carousel_slider/carousel_slider.dart';
+import 'Album.dart';
 
-final List<Plataformas> plataforma = [
-  Plataformas(
-    nome: 'WINDOWS', 
-    imagem: 'https://upload.wikimedia.org/wikipedia/pt/e/e0/Windows_logo.png',
+final List<Album> album = [
+  Album(
+     nome:'The Batman',
+    descricao:'A trilha sonora foi lançada pela WaterTower Music em 25 de fevereiro de 2022, uma semana antes do lançamento do filme. ',
+    imagem:'img/albimg/batman.jpg',
   ),
-  Plataformas(
-    nome: 'SNES', 
-    imagem: 'https://cdn.pixabay.com/photo/2020/05/24/12/13/snes-5214011_960_720.png',
+  Album(
+    nome:'UP: Altas Aventuras',
+    descricao:'Giacchino escreveu uma trilha baseada no tema do personagem que os cineastas sentiram que melhorou a história do filme.',
+    imagem:'img/albimg/up.jpg',
   ),
-  Plataformas(
-    nome: 'GAME BOY', 
-    imagem: 'img/game_boy.png',
+  Album(
+   nome:'Ratatouille',
+    descricao:'Ratatouille é o álbum da trilha sonora do filme homônimo da Disney/Pixar de 2007, composto por Michael Giacchino.',
+    imagem:'img/albimg/rato.jpg',
   ),
-  Plataformas(
-    nome: 'GBA', 
-    imagem: 'img/gba.png',
+  Album(
+   nome:'Black',
+    descricao:'Giacchino fez o Main Theme da Soundtrack original de Black da EA games',
+    imagem:'img/albimg/black.jpg',
   ),
-  Plataformas(
-    nome: 'AMIGAOS', 
-    imagem: 'https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Boing_Ball.svg/1200px-Boing_Ball.svg.png',
+  Album(
+    nome:'The Medal of Honor',
+    descricao:'Uma composição feita por Michael e a EA games Soundtrack',
+    imagem:'img/albimg/medal.jpg',
   ),
 ];
 
-class Pla extends StatelessWidget {
-  const Pla({Key? key});
+class Alb extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text('Álbuns'),
+        backgroundColor: const Color(0xFFFF7A7A),
+      ),
+      body: SingleChildScrollView(
+        child: Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 45.0),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.center,
+            children: album.map((album) {
+              return Column(
+                children: [
+                  SizedBox(height: 30,),
+
+                  Container(
+                    width:800,
+                    height:70,
+                      padding: const EdgeInsets.fromLTRB(10,0,10,10),
+                      decoration: BoxDecoration(
+                        image: DecorationImage(
+                          image: NetworkImage('img/fundoTitulos.png'),
+                          fit:BoxFit.fill,
+                        ),
+                      ),
+                    child: Center(
+                      child: Text(
+                        album.nome,
+                        style: TextStyle(
+                          fontWeight: FontWeight.w900,
+                          fontSize: 30,
+                          color:Color(0xFFF1F2F2),
+                        ),
+                      ),
+                    ),
+                  ),
+
+                  SizedBox(height: 30,),
+
+                  ClipRRect(
+                    borderRadius: BorderRadius.circular(10),
+                    child: GestureDetector(
+                      onTap: () {
+                        Navigator.push(
+                          context,
+                          MaterialPageRoute(
+                            builder: (context) {
+                                return DescricaoAlbum(album: album);
+                            },
+                          ),
+                        );
+                      },
+                      child: Image.network(
+                        album.imagem,
+                        width: 300,
+                      ),
+                    ),
+                  ),
+
+                  SizedBox(height: 30,),
+                ],
+              );
+            }).toList(),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+
+class DescricaoAlbum extends StatelessWidget {
+  final Album album;
+
+  DescricaoAlbum({required this.album});
+
+
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text('Descrição do Álbum'),
+        backgroundColor: const Color(0xFFFF7A7A),
+      ),
+      body: SingleChildScrollView(
+        child: Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 45.0), // Adiciona padding horizontal
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.center,
+            children: [
+
+              SizedBox(height: 30,),
+
+              Container(
+                width:800,
+                height:70,
+                  padding: const EdgeInsets.fromLTRB(10,0,10,10),
+                  decoration: BoxDecoration(
+                    image: DecorationImage(
+                      image: NetworkImage('img/fundoTitulos.png'),
+                      fit:BoxFit.fill,
+                    ),
+                  ),
+                child: Center(
+                  child: Text(
+                    album.nome,
+                    style: TextStyle(
+                      fontWeight: FontWeight.w900,
+                      fontSize: 30,
+                      color:Color(0xFFF1F2F2),
+                    ),
+                  ),
+                ),
+              ),
+
+              SizedBox(height: 50,),
+
+              Container(
+                padding: const EdgeInsets.all(10), // Padding interno do container do texto
+                decoration: BoxDecoration(
+                  color: Color(0xFFFF7A7A), // Cor de fundo do container do texto
+                  borderRadius: BorderRadius.circular(10), // Borda arredondada
+                ),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Container(
+                      padding: const EdgeInsets.all(8.0),
+                      decoration: BoxDecoration(
+                        color: Color.fromARGB(255, 247, 181, 181), // Cor de fundo do título
+                        borderRadius: BorderRadius.circular(10),
+                      ),
+                      child: Center(
+                        child: Text(
+                          'DESCRIÇÃO',
+                          style: TextStyle(
+                            fontSize: 22,
+                            fontWeight: FontWeight.bold,
+                            color: Colors.white, // Cor do texto do título
+                          ),
+                        ),
+                      ),
+                    ),
+                    SizedBox(height: 10,),
+                    Text(
+                      album.descricao,
+                      textAlign: TextAlign.center, // Alinha o texto no centro
+                      style: TextStyle(
+                        fontSize: 16,
+                        fontWeight: FontWeight.bold,
+                        color: Color(0xFFF1F2F2), // Cor do texto
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+
+              SizedBox(height: 30,),
+
+              
+                    SizedBox(height: 10,),
+
+                  ],
+                ),
+              ),
+
+              
+            
+          ),
+        
+      
+    );
+  }
+}
+```
+<br>
+
+![image](https://github.com/user-attachments/assets/2f931ed5-44e4-4aa8-90f9-5bded1e7aa31)
+![image](https://github.com/user-attachments/assets/fa3585d3-fb90-4079-86ac-b757988cfdfc)
+![image](https://github.com/user-attachments/assets/c0830b34-0107-48cc-b60a-96026f21e809)
+![image](https://github.com/user-attachments/assets/26f3fd49-ac38-473b-ae78-c1728186e70e)
+
+
+
+## Tela Prêmios
+Na tela Pre, o layout inclui:
+
+Título da Tela: Um cabeçalho com o título "Prêmios" em um fundo rosa claro.
+
+Carrossel de Imagens: Um carrossel implementado com CarouselSlider, que permite ao usuário deslizar horizontalmente pelos prêmios. Cada item no carrossel exibe:
+
+Imagem do Prêmio: Uma imagem representativa do prêmio (como o Oscar ou Grammy) com bordas suaves e redimensionada para se encaixar bem no layout.
+Nome do Prêmio: O nome do prêmio é exibido em um fundo rosa claro, com bordas arredondadas e texto branco centralizado em uma fonte maior e negrito, tornando o visual limpo e destacando o texto.
+Animação e Controle: O carrossel é configurado para rotação automática, com uma pausa de três segundos em cada item, proporcionando uma navegação suave e uma experiência interativa.
+
+```Dart
+import 'package:flutter/material.dart';
+import 'Premios.dart';
+import 'package:carousel_slider/carousel_slider.dart';
+
+final List<Premios> premios = [
+  Premios(
+    nome: 'Oscar de Melhor Trilha Sonora Original', 
+    imagem: 'img/oscar.jpg',
+  ),
+  Premios(
+    nome: 'Grammy Award: Melhor Composição Instrumental', 
+    imagem: 'img/grammy.jpg',
+  ),
+  Premios(
+    nome: 'Annie Award Música em uma Produção de Longa-metragem', 
+    imagem: 'img/annie.jpg',
+  ),
+  Premios(
+    nome: 'GPrêmio BAFTA de Cinema: Melhor Trilha Sonora Original', 
+    imagem: 'img/bafta.jpg',
+  ),
+  Premios(
+    nome: 'Prêmio Goya de Melhor Trilha Sonora Original', 
+    imagem: 'img/goya.jpg',
+  ),
+];
+
+class Pre extends StatelessWidget {
+  const Pre({Key? key});
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Plataformas'),
-        backgroundColor: const Color(0xFFF9B639),
+        title: const Text('Prêmios'),
+        backgroundColor: const Color(0xFFFF7A7A),
       ),
       body: Column(
         children: [
           SizedBox(height: 20), // Espaço acima do carrossel
           CarouselSlider.builder(
-            itemCount: plataforma.length,
+            itemCount: premios.length,
             itemBuilder: (context, index, realIndex) {
-              final _plataforma = plataforma[index];
+              final _plataforma = premios[index];
               return Column(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
@@ -346,7 +572,7 @@ class Pla extends StatelessWidget {
                   SizedBox(height: 40),
                   Container(
                     decoration: BoxDecoration(
-                      color: const Color(0xFFF9B639), // Cor de fundo do nome da plataforma
+                      color: const Color(0xFFFF7A7A), // Cor de fundo do nome da plataforma
                       borderRadius: BorderRadius.circular(10),
                     ),
                     padding: const EdgeInsets.all(8.0),
@@ -378,36 +604,44 @@ class Pla extends StatelessWidget {
     );
   }
 }
+
 ```
-### Composição da tela
-A tela também possui uma "AppBar" e é organizada em uma coluna (Column), onde contém um carrossel de imagens que exibe diferentes plataformas de jogos. Cada item do carrossel possui uma imagem no topo e, logo abaixo, um texto estilizado dentro de um "Container", que exibe o nome da plataforma. O carrossel é exibido centralizado e passa automaticamente entre as plataformas em intervalos regulares.
+<br>
+
+![image](https://github.com/user-attachments/assets/f09e4848-41a8-4d77-8fd3-4d1bbf7ce939)
+![image](https://github.com/user-attachments/assets/9f4d4bbc-d1cc-4d7e-ac41-7dcc5d36ac95)
 
 
-![PLA](https://github.com/user-attachments/assets/a9fcd2ca-99c2-43ec-97b5-4fda61603175)
+## Tela Personagens
+A estrutura e estilo da interface inclui:
 
+AppBar Personalizada: O cabeçalho exibe o título "Curiosidades" com fundo rosa claro, criando uma identidade visual que harmoniza com a paleta de cores.
 
-## Tela curiosidade
-Dados: Cria uma lista de curiosidades com título e texto.
-Interface: O widget principal é uma tela (`Scaffold`) com uma `AppBar` e um corpo (`SingleChildScrollView`) que contém:
-Um título centralizado com imagem de fundo.
-Uma lista de curiosidades exibida como cartões. Cada curiosidade tem um título e um texto estilizados, organizados em colunas.
+Seção de Título Geral: Um título "CURIOSIDADES" centralizado no topo da tela aparece dentro de uma caixa com fundo decorado, usando uma imagem de fundo e texto em branco. Essa seção ajuda a contextualizar o conteúdo e separa visualmente o título do restante da página.
+
+Lista de Curiosidades:
+
+Cada curiosidade é apresentada como uma Container estilizada com bordas arredondadas e fundo em um tom de rosa.
+Título de cada Curiosidade: Em um contêiner menor com cor de fundo levemente mais escura, o título aparece em letras brancas e em negrito, centralizado.
+Texto da Curiosidade: Abaixo do título, cada curiosidade tem uma breve descrição. O texto está centralizado e estilizado com uma cor clara, tornando-o legível e bem integrado ao tema geral da tela.
+Espaçamento e Layout: Cada curiosidade possui espaçamentos adequados entre si, criando uma separação visual agradável entre os itens e facilitando a leitura.
 
 ```Dart
 import 'package:flutter/material.dart';
 import 'Curiosidade.dart';
 
 final List<Curiosidade> curiosidade = [
-  Curiosidade(
-    titulo: 'VOZ FAMILIAR', 
-    texto: 'SCOTT WEINGER, O DUBLADOR DE ALADDIN NOFILME, TAMBÉM EMPRESTOU SUA VOZ PARA OPERSONAGEM NO JOGO, TRAZENDO AUTENTICIDADE PARA A EXPERIÊNCIA DOS FÃS',
+   Curiosidade(
+    titulo: 'DISNEYLÂNDIA', 
+    texto: 'Ele criou a música para a versão atualizada de 2005 de Space Mountain na Disneylândia.',
   ),
   Curiosidade(
-    titulo: 'EASTER EGG', 
-    texto: 'O JOGO ESTAVA REPLETO DE SEGREDOS E EASTER EGGS, COMO O FAMOSO TRUQUE DE "SELEÇÃO DE NÍVEL" QUE PERMITIA AOS JOGADORES ACESSAR QUALQUER FASE DO JOGO A QUALQUER MOMENTO.',
+    titulo: 'SOBRENOME', 
+    texto: 'Seu sobrenome é pronunciado "juh-kee-no"."',
   ),
   Curiosidade(
-    titulo: 'CENAS DO FILME', 
-    texto: 'ALGUNS NÍVEIS DO JOGO FORAM PROJETADOS PARA RECRIAR CENAS ICÔNICAS DO FILME, PERMITINDO AOS JOGADORES REVIVER MOMENTOS MEMORÁVEIS DA HISTÓRIA DE ALADDIN DE UMA MANEIRA INTERATIVA',
+    titulo: 'FORMAÇÃO', 
+    texto: 'Formou-se na Escola de Artes Visuais com BFA em Cinema e Vídeo em 1990.',
   ),
 ];
 
@@ -419,7 +653,7 @@ class Cur extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         title: const Text('Curiosidades'),
-        backgroundColor: const Color(0xFFF9B639),
+        backgroundColor: const Color(0xFFFF7A7A),
       ),
       body: SingleChildScrollView(
         child: Padding(
@@ -460,7 +694,7 @@ class Cur extends StatelessWidget {
                       Container(
                         padding: const EdgeInsets.all(10), // Padding interno do container do texto
                         decoration: BoxDecoration(
-                          color: Color.fromARGB(255, 216, 150, 7), // Cor de fundo do container do texto
+                          color: Color(0xFFFF7A7A), // Cor de fundo do container do texto
                           borderRadius: BorderRadius.circular(10), // Borda arredondada
                         ),
                         child: Column(
@@ -469,7 +703,7 @@ class Cur extends StatelessWidget {
                             Container(
                               padding: const EdgeInsets.all(8.0),
                               decoration: BoxDecoration(
-                                color: Color.fromARGB(255, 194, 132, 0), // Cor de fundo do título
+                                color: Color.fromARGB(255, 248, 144, 144), // Cor de fundo do título
                                 borderRadius: BorderRadius.circular(10),
                               ),
                               child: Center(
@@ -511,279 +745,11 @@ class Cur extends StatelessWidget {
   }
 }
 
-```
-### Composição da tela
-A tela também possui uma "AppBar" e é organizada em uma coluna (Column). No topo, há um título centralizado dentro de um "Container" com imagem de fundo. Abaixo do título, várias curiosidades são exibidas, cada uma dentro de um "Container" estilizado com cor de fundo e bordas arredondadas. Cada curiosidade contém um título em destaque e um texto explicativo logo abaixo. Esses elementos são organizados verticalmente com espaçamento entre eles.
-
-![CUR](https://github.com/user-attachments/assets/5b399119-d364-469a-88b2-8c3e6c1255c3)
-
-
-## Tela Personagens
-Lista de Personagens define uma lista de objetos `Personagem`, cada um com nome, história, aparência e imagem.
-Tela `Per`
-Exibe uma `AppBar` com o título "Personagens".
-Usa um `SingleChildScrollView` para permitir a rolagem da lista de personagens.
-Cada personagem é exibido com o nome estilizado dentro de um `Container` e sua imagem logo abaixo.
-Ao clicar na imagem, o usuário é levado para outra tela (`DescricaoPersonagem`), que exibe mais detalhes sobre a história e aparência do personagem.
-Tela `DescricaoPersonagem`
-Contém a descrição detalhada do personagem dividido em "História" e "Aparência", cada um estilizado com títulos em destaque dentro de `Containers`.
-
-
-```Dart
-import 'package:flutter/material.dart';
-import 'Personagem.dart';
-
-final List<Personagem> personagem = [
-  Personagem(
-    nome:'Aladdin',
-    historia:'Aladdin , também conhecido como Príncipe Ali Ababwa , é o principal protagonista da franquia Aladdin . Um ex-rato de rua da cidade de Agrabah , Aladdin passou grande parte de sua juventude lutando por comida e se esquivando de guardas com seus companheiros macacos e papagaios, Abu e Iago. Embora otimista, a educação pobre de Aladdin o deixou com uma insegurança severa, fazendo-o se sentir inútil e indigno de amor, especificamente o da Princesa Jasmine. ',
-    aparencia:'Aladdin é um jovem tradicionalmente bonito, esbelto e ligeiramente musculoso, com ombros largos, pele bronzeada, sem mamilos, cabelo preto bagunçado, sobrancelhas grossas e olhos castanhos.',
-    imagem:'img/persoimg/aladdin.jpg',
-  ),
-  Personagem(
-    nome:'Jasmine',
-    historia:'Jasmine é a filha de dezesseis anos do rico sultão de Agrabah. Não querendo se casar com nenhum dos príncipes esnobes e egocêntricos que seu pai sugere, ela foge de casa, mas nunca tendo saído do palácio antes, ela inadvertidamente se mete em problemas quando dá uma maçã a um garoto sem pagar por ela. Antes que o comerciante possa puni-la amputando sua mão, um moleque de rua chamado Aladdin rapidamente intervém e a salva alegando que Jasmine é sua irmã.',
-    aparencia:'Jasmine é uma jovem garota árabe e princesa de Agrabah, cuja aparência pode ser resumida em simplesmente "linda". Ela é mais conhecida por seu rosto bonito, sorriso encantador e linda voz para cantar.',
-    imagem:'img/persoimg/jasmine.jpg',
-  ),
-  Personagem(
-    nome:'Genie',
-    historia:'O Gênio é o tritagonista. Eventualmente, sua lâmpada é colocada na Caverna das Maravilhas , onde é encontrada por Aladdin. Aladdin (apelidado de "Al" por Gênio) engana Gênio para libertar a si mesmo e Abu da Caverna das Maravilhas sem ter que desejar isso. Aladdin usa seu primeiro desejo para se tornar um príncipe para impressionar Jasmine , mas não antes de prometer a Gênio que o libertará da lâmpada usando seu terceiro desejo.',
-    aparencia:'Genie foi visto em várias formas, incluindo algumas imitações notáveis. Sua aparência padrão, no entanto, é um homem azul, de peito largo, com três dedos e cabelo preto preso em um rabo de cavalo e uma barba com um redemoinho que se projeta no queixo.',
-    imagem:'img/persoimg/genio.jpg',
-  ),
-  Personagem(
-    nome:'Jafar',
-    historia:'Jafar é apresentado como o sinistro Vizir Real do Sultão de Agrabah que deseja poder sobre Agrabah. Ele é a segunda autoridade mais poderosa em Agrabah, respondendo apenas ao Sultão. Ele está sempre acompanhado por seu papagaio de estimação sarcástico e tortuoso, Iago.',
-    aparencia:'Jafar é um homem alto e esbelto, vestido com roupas extravagantes, sempre visto carregando um cajado dourado, com olhos de rubi e cabeça de cobra para complementar seus poderes mágicos. Jafar tem um cavanhaque preto e torcido e um bigode fraco, bem como delineador cinza.',
-    imagem:'img/persoimg/jafar.jpg',
-  ),
-  Personagem(
-    nome:'Iago',
-    historia:'Jafar pegou Iago no bazar de Agrabah e o criou como seu cúmplice no crime, ensinando-o a falar fluentemente. ( Aladdin: O Retorno de Jafar ) Ele e Jafar permaneceram juntos desde então, com Jafar frequentemente viajando pelo mundo em busca de lendas e informações sobre Gênios , bem como encontrando conhecimento e relíquias que lhe dariam a habilidade de se tornar um feiticeiro poderoso, tudo o que Iago mantinha de olho enquanto se certificava de lembrar de cada pedaço de informação para Jafar.',
-    aparencia:'Iago é um pássaro papagaio muito mesquinho e normalmente se alia a quem mais o beneficia. Ele é caracterizado pelo uso frequente de sarcasmo mordaz, bem como por uma sagacidade afiada. E ele também é conhecido como indelicado, agressivo, rabugento, desagradável, tenaz, despreocupado, erudito, generoso, idealista, malandro e descortês.',
-    imagem:'img/persoimg/iago.jpg',
-  ),
-];
-
-class Per extends StatelessWidget {
-  @override
-  Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(
-        title: const Text('Personagens'),
-        backgroundColor: const Color(0xFFF9B639),
-      ),
-      body: SingleChildScrollView(
-        child: Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 45.0),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.center,
-            children: personagem.map((_personagem) {
-              return Column(
-                children: [
-                  SizedBox(height: 30,),
-
-                  Container(
-                    width:800,
-                    height:70,
-                      padding: const EdgeInsets.fromLTRB(10,0,10,10),
-                      decoration: BoxDecoration(
-                        image: DecorationImage(
-                          image: NetworkImage('img/fundoTitulos.png'),
-                          fit:BoxFit.fill,
-                        ),
-                      ),
-                    child: Center(
-                      child: Text(
-                        _personagem.nome,
-                        style: TextStyle(
-                          fontWeight: FontWeight.w900,
-                          fontSize: 30,
-                          color:Color(0xFFF1F2F2),
-                        ),
-                      ),
-                    ),
-                  ),
-
-                  SizedBox(height: 30,),
-
-                  ClipRRect(
-                    borderRadius: BorderRadius.circular(10),
-                    child: GestureDetector(
-                      onTap: () {
-                        Navigator.push(
-                          context,
-                          MaterialPageRoute(
-                            builder: (context) {
-                                return DescricaoPersonagem(personagem: _personagem);
-                            },
-                          ),
-                        );
-                      },
-                      child: Image.network(
-                        _personagem.imagem,
-                        width: 300,
-                      ),
-                    ),
-                  ),
-
-                  SizedBox(height: 30,),
-                ],
-              );
-            }).toList(),
-          ),
-        ),
-      ),
-    );
-  }
-}
-
-
-class DescricaoPersonagem extends StatelessWidget {
-  final Personagem personagem;
-
-  DescricaoPersonagem({required this.personagem});
-
-
-  Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(
-        title: const Text('Descrição do Personagem'),
-        backgroundColor: const Color(0xFFF9B639),
-      ),
-      body: SingleChildScrollView(
-        child: Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 45.0), // Adiciona padding horizontal
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.center,
-            children: [
-
-              SizedBox(height: 30,),
-
-              Container(
-                width:800,
-                height:70,
-                  padding: const EdgeInsets.fromLTRB(10,0,10,10),
-                  decoration: BoxDecoration(
-                    image: DecorationImage(
-                      image: NetworkImage('img/fundoTitulos.png'),
-                      fit:BoxFit.fill,
-                    ),
-                  ),
-                child: Center(
-                  child: Text(
-                    personagem.nome,
-                    style: TextStyle(
-                      fontWeight: FontWeight.w900,
-                      fontSize: 30,
-                      color:Color(0xFFF1F2F2),
-                    ),
-                  ),
-                ),
-              ),
-
-              SizedBox(height: 50,),
-
-              Container(
-                padding: const EdgeInsets.all(10), // Padding interno do container do texto
-                decoration: BoxDecoration(
-                  color: Color.fromARGB(255, 216, 150, 7), // Cor de fundo do container do texto
-                  borderRadius: BorderRadius.circular(10), // Borda arredondada
-                ),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Container(
-                      padding: const EdgeInsets.all(8.0),
-                      decoration: BoxDecoration(
-                        color: Color.fromARGB(255, 194, 132, 0), // Cor de fundo do título
-                        borderRadius: BorderRadius.circular(10),
-                      ),
-                      child: Center(
-                        child: Text(
-                          'HISTÓRIA',
-                          style: TextStyle(
-                            fontSize: 22,
-                            fontWeight: FontWeight.bold,
-                            color: Colors.white, // Cor do texto do título
-                          ),
-                        ),
-                      ),
-                    ),
-                    SizedBox(height: 10,),
-                    Text(
-                      personagem.historia,
-                      textAlign: TextAlign.center, // Alinha o texto no centro
-                      style: TextStyle(
-                        fontSize: 16,
-                        fontWeight: FontWeight.bold,
-                        color: Color(0xFFF1F2F2), // Cor do texto
-                      ),
-                    ),
-                  ],
-                ),
-              ),
-
-              SizedBox(height: 30,),
-
-              Container(
-                padding: const EdgeInsets.all(10), // Padding interno do container do texto
-                decoration: BoxDecoration(
-                  color: Color.fromARGB(255, 216, 150, 7), // Cor de fundo do container do texto
-                  borderRadius: BorderRadius.circular(10), // Borda arredondada
-                ),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Container(
-                      padding: const EdgeInsets.all(8.0),
-                      decoration: BoxDecoration(
-                        color: Color.fromARGB(255, 194, 132, 0), // Cor de fundo do título
-                        borderRadius: BorderRadius.circular(10),
-                      ),
-                      child: Center(
-                        child: Text(
-                          'APARÊNCIA',
-                          style: TextStyle(
-                            fontSize: 22,
-                            fontWeight: FontWeight.bold,
-                            color: Colors.white, // Cor do texto do título
-                          ),
-                        ),
-                      ),
-                    ),
-
-                    SizedBox(height: 10,),
-
-                    Text(
-                      personagem.aparencia,
-                      textAlign: TextAlign.center, // Alinha o texto no centro
-                      style: TextStyle(
-                        fontSize: 16,
-                        fontWeight: FontWeight.bold,
-                        color: Color(0xFFF1F2F2), // Cor do texto
-                      ),
-                    ),
-                  ],
-                ),
-              ),
-
-              SizedBox(height: 30,),
-            ],
-          ),
-        ),
-      ),
-    );
-  }
-}
 
 ```
-### Composição da tela
-A tela também possui uma "AppBar" e é organizada em uma coluna (Column). Cada personagem é exibido com seu nome dentro de um "Container" estilizado com uma imagem de fundo. Abaixo do nome, há uma imagem do personagem que, ao ser clicada, leva a uma nova tela onde os detalhes da história e aparência do personagem são apresentados. Esses detalhes estão dentro de "Containers" estilizados com títulos em destaque e textos explicativos logo abaixo, tudo alinhado ao centro.
+<br>
+
+![image](https://github.com/user-attachments/assets/980e8b5f-bb8a-4ae4-9c61-9ae0d40a0459)
 
 
-![PER1](https://github.com/user-attachments/assets/3d4d5b68-cbc7-4fb7-8500-1325adb8dedd)
-![PER2](https://github.com/user-attachments/assets/8248826e-193a-477f-bec5-b3648c0adae6)
-![PER3](https://github.com/user-attachments/assets/a02befec-4007-4562-96ae-740fc8a6e420)
 
