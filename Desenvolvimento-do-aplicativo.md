@@ -2,9 +2,8 @@
 
 ## Vídeo com a execução do projeto
 
-https://github.com/user-attachments/assets/64f5aa2b-c608-4100-80f1-7584048aa32b
 
-
+https://github.com/user-attachments/assets/039de12a-4123-427a-8b09-548aefbdeb33
 
 
 
